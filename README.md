@@ -17,7 +17,21 @@ questions such as:
 - Which products are at their reorder point and need replenishment?
 - Where do weekly anomalies and year-over-year shifts occur?
 
-**Live dashboard:** https://retail-demand-intelligence-demo.streamlit.app/
+**Live dashboard:** https://retail-demand-intelligence-demo.streamlit.app/ (if it shows a sleep page, click the button to wake it up)
+
+## Dashboard Preview
+
+**Hour-of-day demand by channel:** In-Store peaks at 13:00, Online at 21:00 and Mobile App at 22:00, so staffing and promotions should follow a different clock for each channel.
+
+![Hour-of-day demand curve](grading-artifacts/charts/Chart3_hourly_demand.png)
+
+**Return rate by category and channel:** Apparel & Accessories bought Online has the highest return rate (24.9%), versus 1.0% for Food & Snacks bought In-Store.
+
+![Return rate heatmap](grading-artifacts/charts/Chart6_return_heatmap.png)
+
+**Weekly anomaly detection:** Gifts & Seasonal revenue in the week of Dec 16, 2024 was 7.2× an average week.
+
+![Weekly anomaly highlight](grading-artifacts/charts/Chart7_anomaly.png)
 
 ## Team & My Role
 
